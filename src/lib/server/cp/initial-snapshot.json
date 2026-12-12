@@ -1,0 +1,252 @@
+{
+  "key": "codeforces:niteshpatelsd|leetcode:niteshpatelsd|codechef:niteshpatelsd|atcoder:niteshpatelsd",
+  "timestampMs": 1797028200000,
+  "response": {
+    "profiles": [
+      {
+        "platform": "codeforces",
+        "handle": "niteshpatelsd",
+        "profileUrl": "https://codeforces.com/profile/niteshpatelsd",
+        "available": true,
+        "sourceKind": "official-api",
+        "fetchedAt": "2026-12-11T22:30:00.000Z",
+        "currentRating": 1005,
+        "peakRating": 1043,
+        "rankTitle": "newbie",
+        "globalRank": null,
+        "countryRank": null,
+        "percentile": null,
+        "contestsParticipated": 6,
+        "problemsSolved": null,
+        "recentContests": [
+          {
+            "platform": "codeforces",
+            "contestName": "Codeforces Round 1139 (Div. 2)",
+            "date": "2026-12-05",
+            "rank": 7573,
+            "ratingChange": -38,
+            "oldRating": 1043,
+            "newRating": 1005
+          },
+          {
+            "platform": "codeforces",
+            "contestName": "Codeforces Round 1135 (Div. 2)",
+            "date": "2026-11-15",
+            "rank": 3274,
+            "ratingChange": 166,
+            "oldRating": 877,
+            "newRating": 1043
+          },
+          {
+            "platform": "codeforces",
+            "contestName": "Codeforces Round 1134 (Div. 4)",
+            "date": "2026-11-12",
+            "rank": 16634,
+            "ratingChange": 47,
+            "oldRating": 830,
+            "newRating": 877
+          },
+          {
+            "platform": "codeforces",
+            "contestName": "Codeforces Round 1059 (Div. 3)",
+            "date": "2025-10-17",
+            "rank": 14243,
+            "ratingChange": 182,
+            "oldRating": 648,
+            "newRating": 830
+          },
+          {
+            "platform": "codeforces",
+            "contestName": "Codeforces Round 1050 (Div. 4)",
+            "date": "2025-09-13",
+            "rank": 10630,
+            "ratingChange": 273,
+            "oldRating": 375,
+            "newRating": 648
+          },
+          {
+            "platform": "codeforces",
+            "contestName": "Codeforces Round 1034 (Div. 3)",
+            "date": "2025-07-01",
+            "rank": 20288,
+            "ratingChange": 375,
+            "oldRating": 0,
+            "newRating": 375
+          }
+        ]
+      },
+      {
+        "platform": "leetcode",
+        "handle": "niteshpatelsd",
+        "profileUrl": "https://leetcode.com/u/niteshpatelsd",
+        "available": true,
+        "sourceKind": "unofficial-endpoint",
+        "fetchedAt": "2026-12-11T22:30:00.000Z",
+        "currentRating": null,
+        "peakRating": null,
+        "rankTitle": null,
+        "globalRank": null,
+        "countryRank": null,
+        "percentile": null,
+        "contestsParticipated": 5,
+        "problemsSolved": 290,
+        "recentContests": [
+          {
+            "platform": "leetcode",
+            "contestName": "Biweekly Contest 197",
+            "date": "2026-12-05",
+            "rank": null,
+            "ratingChange": null,
+            "oldRating": null,
+            "newRating": null
+          },
+          {
+            "platform": "leetcode",
+            "contestName": "Biweekly Contest 195",
+            "date": "2026-11-07",
+            "rank": null,
+            "ratingChange": null,
+            "oldRating": null,
+            "newRating": null
+          },
+          {
+            "platform": "leetcode",
+            "contestName": "Biweekly Contest 194",
+            "date": "2026-10-24",
+            "rank": null,
+            "ratingChange": null,
+            "oldRating": null,
+            "newRating": null
+          },
+          {
+            "platform": "leetcode",
+            "contestName": "Weekly Contest 522",
+            "date": "2026-10-04",
+            "rank": null,
+            "ratingChange": null,
+            "oldRating": null,
+            "newRating": null
+          },
+          {
+            "platform": "leetcode",
+            "contestName": "Biweekly Contest 192",
+            "date": "2026-09-26",
+            "rank": null,
+            "ratingChange": null,
+            "oldRating": null,
+            "newRating": null
+          }
+        ]
+      },
+      {
+        "platform": "codechef",
+        "handle": "niteshpatelsd",
+        "profileUrl": "https://www.codechef.com/users/niteshpatelsd",
+        "available": true,
+        "sourceKind": "public-endpoint",
+        "fetchedAt": "2026-12-11T22:30:00.000Z",
+        "currentRating": 1476,
+        "peakRating": 1476,
+        "rankTitle": "2★",
+        "globalRank": 28608,
+        "countryRank": 27148,
+        "percentile": null,
+        "contestsParticipated": 3,
+        "problemsSolved": 98,
+        "recentContests": [
+          {
+            "platform": "codechef",
+            "contestName": "Starters 268(Rated)",
+            "date": "2026-12-09",
+            "rank": 1280,
+            "ratingChange": 6,
+            "oldRating": 1470,
+            "newRating": 1476
+          },
+          {
+            "platform": "codechef",
+            "contestName": "Starters 267(Rated)",
+            "date": "2026-12-02",
+            "rank": 787,
+            "ratingChange": 137,
+            "oldRating": 1333,
+            "newRating": 1470
+          },
+          {
+            "platform": "codechef",
+            "contestName": "Starters 262 (Rated for All)",
+            "date": "2026-10-28",
+            "rank": 1024,
+            "ratingChange": null,
+            "oldRating": null,
+            "newRating": 1333
+          }
+        ]
+      },
+      {
+        "platform": "atcoder",
+        "handle": "niteshpatelsd",
+        "profileUrl": "https://atcoder.jp/users/niteshpatelsd",
+        "available": true,
+        "sourceKind": "public-endpoint",
+        "fetchedAt": "2026-12-11T22:30:00.000Z",
+        "currentRating": 11,
+        "peakRating": 11,
+        "rankTitle": null,
+        "globalRank": null,
+        "countryRank": null,
+        "percentile": null,
+        "contestsParticipated": 4,
+        "problemsSolved": null,
+        "recentContests": [
+          {
+            "platform": "atcoder",
+            "contestName": "AtCoder Beginner Contest 487",
+            "date": "2026-12-05",
+            "rank": 8984,
+            "ratingChange": null,
+            "oldRating": null,
+            "newRating": null
+          },
+          {
+            "platform": "atcoder",
+            "contestName": "SMBC Programming Contest #2 (AtCoder Beginner Contest 481）",
+            "date": "2026-10-24",
+            "rank": 8909,
+            "ratingChange": 7,
+            "oldRating": 4,
+            "newRating": 11
+          },
+          {
+            "platform": "atcoder",
+            "contestName": "AtCoder Beginner Contest 479",
+            "date": "2026-10-11",
+            "rank": 7341,
+            "ratingChange": 4,
+            "oldRating": 0,
+            "newRating": 4
+          },
+          {
+            "platform": "atcoder",
+            "contestName": "AtCoder Regular Contest++ 232",
+            "date": "2026-10-10",
+            "rank": 325,
+            "ratingChange": null,
+            "oldRating": null,
+            "newRating": null
+          }
+        ]
+      }
+    ],
+    "aggregate": {
+      "contestsParticipated": 18,
+      "problemsSolved": 388,
+      "peakGlobalRank": 28608
+    },
+    "fetchedAt": "2026-12-11T22:30:00.000Z",
+    "cache": {
+      "hit": false,
+      "maxAgeSeconds": 86400
+    }
+  }
+}
